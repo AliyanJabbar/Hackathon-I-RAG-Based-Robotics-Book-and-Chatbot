@@ -10,7 +10,6 @@ node_modules/
 dist/
 build/
 *.log
-.env*
 
 # Docusaurus specific
 .docusaurus/
@@ -23,9 +22,9 @@ build/
 Thumbs.db
 
 # IDEs
-.vscode/
 .idea/
 
 # Temporary files
 *.tmp
 *.swp
+config.bat
