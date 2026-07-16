@@ -21,7 +21,7 @@ export default function AIAssistantWidget() {
   } = useDocusaurusContext();
 
   const apiBase = process.env.NODE_ENV === 'development'
-    ? (customFields.BACKEND_URL || 'http://localhost:8000')
+    ? (customFields?.BACKEND_URL || 'http://localhost:8000')
     : '/api';
 
   const { isOpen, setIsOpen, draftText, clearDraftText } = useChat();
@@ -37,7 +37,7 @@ export default function AIAssistantWidget() {
   const inputRef = useRef<HTMLInputElement>(null);
 
   const suggestedQuestions = [
-    "What is the ZMP stability criterion?",
+    "What is Sensorimotor Intelligence?",
     "How do I install the ROS2 dependencies?",
     "Explain the inverse kinematics module.",
   ];
