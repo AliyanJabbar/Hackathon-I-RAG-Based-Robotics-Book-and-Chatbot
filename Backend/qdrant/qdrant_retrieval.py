@@ -33,7 +33,8 @@ def retrieve_data(query):
     result = qdrant.query_points(
         collection_name=qdrant_collection_name,
         query=embedding,
-        limit=5
+        limit=2
     )
-    return [point.payload["text"] for point in result.points]
+    # Safely truncate each chunk to a reasonable character limit (e.g., 1000 characters)
+    return [point.payload["text"][:1000] for point in result.points]    
 
